@@ -15,7 +15,7 @@ at `device/xiaomi/ruan-kernel`.
 
 ## Why the 5.10 modules are still here
 
-The 6.6 kernel is monolithic, so it loads none of these. The ROM's vendor
+The 6.6 kernel doesn't use any of these. The ROM's vendor
 init still loads them from vendor_dlkm and waits for that to finish, and
 the kernel (booted with `module.ignore_loads=1`) makes those loads succeed
 without loading anything. Wi-Fi also starts at the point where vendor init
